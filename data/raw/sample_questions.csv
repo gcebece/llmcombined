@@ -1,0 +1,9 @@
+question_id,question_text,subject,difficulty,concepts
+Q001,Calculate the derivative of f(x) = 3x^2 + 2x - 1,Mathematics,Medium,"['calculus', 'derivatives', 'polynomial functions']"
+Q002,A ball is thrown upward with initial velocity 20 m/s. Find the maximum height.,Physics,Medium,"['kinematics', 'projectile motion', 'physics equations']"
+Q003,Solve the equation: 2x + 5 = 13,Mathematics,Easy,"['algebra', 'linear equations', 'solving equations']"
+Q004,Find the area under the curve y = x^2 from x=0 to x=2,Mathematics,Hard,"['calculus', 'integration', 'area calculation']"
+Q005,Calculate the force required to accelerate a 5kg mass at 2 m/s^2,Physics,Easy,"['force', 'acceleration', ""Newton's laws""]"
+Q006,Integrate ∫(2x + 3)dx from 0 to 5,Mathematics,Medium,"['calculus', 'integration', 'definite integrals']"
+Q007,Find the velocity of an object after 3 seconds if it starts from rest with acceleration 4 m/s²,Physics,Easy,"['kinematics', 'velocity', 'acceleration']"
+Q008,Solve the quadratic equation: x² - 5x + 6 = 0,Mathematics,Medium,"['algebra', 'quadratic equations', 'factoring']"

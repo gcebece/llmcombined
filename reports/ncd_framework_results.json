@@ -1,0 +1,2001 @@
+{
+  "training_history": [
+    {
+      "iteration": 0,
+      "likelihood": -30.70354477980959,
+      "improvement": Infinity,
+      "avg_mastery": 0.4678894434589019,
+      "mastery_variance": 0.05015015078023263
+    },
+    {
+      "iteration": 1,
+      "likelihood": -30.73390543976423,
+      "improvement": -0.030360659954638436,
+      "avg_mastery": 0.4663492625341797,
+      "mastery_variance": 0.039995564260713566
+    },
+    {
+      "iteration": 2,
+      "likelihood": -30.716491111456982,
+      "improvement": 0.017414328307246763,
+      "avg_mastery": 0.4654633099808255,
+      "mastery_variance": 0.03280982410534373
+    },
+    {
+      "iteration": 3,
+      "likelihood": -30.730342274027244,
+      "improvement": -0.013851162570261977,
+      "avg_mastery": 0.4644805026624613,
+      "mastery_variance": 0.02805587760688244
+    },
+    {
+      "iteration": 4,
+      "likelihood": -30.75017111309348,
+      "improvement": -0.01982883906623556,
+      "avg_mastery": 0.46359974283184646,
+      "mastery_variance": 0.02477481710823157
+    },
+    {
+      "iteration": 5,
+      "likelihood": -30.71545812391438,
+      "improvement": 0.034712989179098486,
+      "avg_mastery": 0.46337594081385863,
+      "mastery_variance": 0.022080182694981982
+    },
+    {
+      "iteration": 6,
+      "likelihood": -30.602963798553432,
+      "improvement": 0.11249432536094872,
+      "avg_mastery": 0.4640741439511374,
+      "mastery_variance": 0.019848735236030222
+    },
+    {
+      "iteration": 7,
+      "likelihood": -30.401259051153566,
+      "improvement": 0.20170474739986588,
+      "avg_mastery": 0.4659061498928026,
+      "mastery_variance": 0.01846301998799523
+    },
+    {
+      "iteration": 8,
+      "likelihood": -30.11660437914467,
+      "improvement": 0.28465467200889805,
+      "avg_mastery": 0.46897896628679797,
+      "mastery_variance": 0.018721187097150295
+    },
+    {
+      "iteration": 9,
+      "likelihood": -29.8263676244777,
+      "improvement": 0.2902367546669673,
+      "avg_mastery": 0.4722239372788236,
+      "mastery_variance": 0.020381391040016256
+    },
+    {
+      "iteration": 10,
+      "likelihood": -29.703106514517284,
+      "improvement": 0.12326110996041706,
+      "avg_mastery": 0.47239084298531153,
+      "mastery_variance": 0.018335839287112448
+    },
+    {
+      "iteration": 11,
+      "likelihood": -29.523290032072573,
+      "improvement": 0.1798164824447106,
+      "avg_mastery": 0.47273946206527084,
+      "mastery_variance": 0.015206716903441353
+    },
+    {
+      "iteration": 12,
+      "likelihood": -29.329876724742387,
+      "improvement": 0.1934133073301858,
+      "avg_mastery": 0.47350790810229165,
+      "mastery_variance": 0.013984523647826184
+    },
+    {
+      "iteration": 13,
+      "likelihood": -29.241652852787077,
+      "improvement": 0.08822387195531078,
+      "avg_mastery": 0.47732563964195257,
+      "mastery_variance": 0.013786020077371671
+    },
+    {
+      "iteration": 14,
+      "likelihood": -29.45778557162373,
+      "improvement": -0.2161327188366542,
+      "avg_mastery": 0.4819816580145411,
+      "mastery_variance": 0.014868365260040534
+    },
+    {
+      "iteration": 15,
+      "likelihood": -29.978600271635692,
+      "improvement": -0.520814700011961,
+      "avg_mastery": 0.4794771760110217,
+      "mastery_variance": 0.014664820202120723
+    },
+    {
+      "iteration": 16,
+      "likelihood": -30.560960570424054,
+      "improvement": -0.5823602987883625,
+      "avg_mastery": 0.4727510057233225,
+      "mastery_variance": 0.01771927237229725
+    },
+    {
+      "iteration": 17,
+      "likelihood": -30.72473628894307,
+      "improvement": -0.16377571851901607,
+      "avg_mastery": 0.4701923150941431,
+      "mastery_variance": 0.01917588626744299
+    },
+    {
+      "iteration": 18,
+      "likelihood": -30.820217374852625,
+      "improvement": -0.09548108590955451,
+      "avg_mastery": 0.4692673846266473,
+      "mastery_variance": 0.0184409810826927
+    },
+    {
+      "iteration": 19,
+      "likelihood": -30.987475751725476,
+      "improvement": -0.1672583768728515,
+      "avg_mastery": 0.4676474877223601,
+      "mastery_variance": 0.015950801023659672
+    },
+    {
+      "iteration": 20,
+      "likelihood": -31.191147351756918,
+      "improvement": -0.20367160003144136,
+      "avg_mastery": 0.4644808956007225,
+      "mastery_variance": 0.012231240906200376
+    },
+    {
+      "iteration": 21,
+      "likelihood": -31.41149378615438,
+      "improvement": -0.22034643439746304,
+      "avg_mastery": 0.46015761963749263,
+      "mastery_variance": 0.0099689076466239
+    },
+    {
+      "iteration": 22,
+      "likelihood": -31.292154398640072,
+      "improvement": 0.11933938751430873,
+      "avg_mastery": 0.4583308669628667,
+      "mastery_variance": 0.011386190904144484
+    },
+    {
+      "iteration": 23,
+      "likelihood": -30.78624054133192,
+      "improvement": 0.5059138573081512,
+      "avg_mastery": 0.45989646521815136,
+      "mastery_variance": 0.013390346692065439
+    },
+    {
+      "iteration": 24,
+      "likelihood": -30.360711659346254,
+      "improvement": 0.42552888198566663,
+      "avg_mastery": 0.4658491378664538,
+      "mastery_variance": 0.015522416816455893
+    },
+    {
+      "iteration": 25,
+      "likelihood": -30.020082369367977,
+      "improvement": 0.3406292899782777,
+      "avg_mastery": 0.4694381871809229,
+      "mastery_variance": 0.016336638570473513
+    },
+    {
+      "iteration": 26,
+      "likelihood": -29.71518441264446,
+      "improvement": 0.30489795672351505,
+      "avg_mastery": 0.47321905015284854,
+      "mastery_variance": 0.018710964409736158
+    },
+    {
+      "iteration": 27,
+      "likelihood": -29.592441438212525,
+      "improvement": 0.1227429744319366,
+      "avg_mastery": 0.47418466496823575,
+      "mastery_variance": 0.017561987321418483
+    },
+    {
+      "iteration": 28,
+      "likelihood": -29.39930741162847,
+      "improvement": 0.19313402658405465,
+      "avg_mastery": 0.47529911754965626,
+      "mastery_variance": 0.014706708697128361
+    },
+    {
+      "iteration": 29,
+      "likelihood": -29.169106462059574,
+      "improvement": 0.23020094956889636,
+      "avg_mastery": 0.4770113231098955,
+      "mastery_variance": 0.011978644498214818
+    },
+    {
+      "iteration": 30,
+      "likelihood": -29.024074868536164,
+      "improvement": 0.14503159352340944,
+      "avg_mastery": 0.47852955872241076,
+      "mastery_variance": 0.012816146455200985
+    },
+    {
+      "iteration": 31,
+      "likelihood": -29.079900736909035,
+      "improvement": -0.05582586837287096,
+      "avg_mastery": 0.4843955353428716,
+      "mastery_variance": 0.013906330109925943
+    },
+    {
+      "iteration": 32,
+      "likelihood": -29.608156733772823,
+      "improvement": -0.5282559968637877,
+      "avg_mastery": 0.4838441566686714,
+      "mastery_variance": 0.013764148059483478
+    },
+    {
+      "iteration": 33,
+      "likelihood": -30.155968867969147,
+      "improvement": -0.5478121341963238,
+      "avg_mastery": 0.4778446435034401,
+      "mastery_variance": 0.015276794509851421
+    },
+    {
+      "iteration": 34,
+      "likelihood": -30.481174651672653,
+      "improvement": -0.32520578370350606,
+      "avg_mastery": 0.47317551082587783,
+      "mastery_variance": 0.018390661395930732
+    },
+    {
+      "iteration": 35,
+      "likelihood": -30.55954524494856,
+      "improvement": -0.07837059327590623,
+      "avg_mastery": 0.4722848276183274,
+      "mastery_variance": 0.018033080552567336
+    },
+    {
+      "iteration": 36,
+      "likelihood": -30.719218748547465,
+      "improvement": -0.1596735035989063,
+      "avg_mastery": 0.4708530604997883,
+      "mastery_variance": 0.016040354195062872
+    },
+    {
+      "iteration": 37,
+      "likelihood": -30.910493124435913,
+      "improvement": -0.19127437588844742,
+      "avg_mastery": 0.4679740857919501,
+      "mastery_variance": 0.012353834092245301
+    },
+    {
+      "iteration": 38,
+      "likelihood": -31.124425446451706,
+      "improvement": -0.21393232201579337,
+      "avg_mastery": 0.4636946564278094,
+      "mastery_variance": 0.00944129379642843
+    },
+    {
+      "iteration": 39,
+      "likelihood": -31.164535099304473,
+      "improvement": -0.040109652852766686,
+      "avg_mastery": 0.4603266196900392,
+      "mastery_variance": 0.010589212404800251
+    },
+    {
+      "iteration": 40,
+      "likelihood": -30.65893748658508,
+      "improvement": 0.5055976127193915,
+      "avg_mastery": 0.46100841481011856,
+      "mastery_variance": 0.012971349696621889
+    },
+    {
+      "iteration": 41,
+      "likelihood": -30.260970136729043,
+      "improvement": 0.39796734985603877,
+      "avg_mastery": 0.4660372780926825,
+      "mastery_variance": 0.013642905455230945
+    },
+    {
+      "iteration": 42,
+      "likelihood": -29.898989885491982,
+      "improvement": 0.36198025123706046,
+      "avg_mastery": 0.4703404635074705,
+      "mastery_variance": 0.015173812873354049
+    },
+    {
+      "iteration": 43,
+      "likelihood": -29.514520276425362,
+      "improvement": 0.3844696090666204,
+      "avg_mastery": 0.4749110505553492,
+      "mastery_variance": 0.017982411743619624
+    },
+    {
+      "iteration": 44,
+      "likelihood": -29.411061326953778,
+      "improvement": 0.10345894947158385,
+      "avg_mastery": 0.47599868262652595,
+      "mastery_variance": 0.01722369186477479
+    },
+    {
+      "iteration": 45,
+      "likelihood": -29.23166704991649,
+      "improvement": 0.17939427703728938,
+      "avg_mastery": 0.47719330409732436,
+      "mastery_variance": 0.014642504525781733
+    },
+    {
+      "iteration": 46,
+      "likelihood": -29.00598868671999,
+      "improvement": 0.22567836319649714,
+      "avg_mastery": 0.4790286221130669,
+      "mastery_variance": 0.011510348370081275
+    },
+    {
+      "iteration": 47,
+      "likelihood": -28.818829492041516,
+      "improvement": 0.18715919467847542,
+      "avg_mastery": 0.48118440777003857,
+      "mastery_variance": 0.011229546067701487
+    },
+    {
+      "iteration": 48,
+      "likelihood": -28.79466694428299,
+      "improvement": 0.02416254775852522,
+      "avg_mastery": 0.4865618096775374,
+      "mastery_variance": 0.01336976364754264
+    },
+    {
+      "iteration": 49,
+      "likelihood": -29.28905066805488,
+      "improvement": -0.49438372377188955,
+      "avg_mastery": 0.48743864114592916,
+      "mastery_variance": 0.013407247050792144
+    }
+  ],
+  "converged": "True",
+  "final_likelihood": -29.28905066805488,
+  "cognitive_profiles": {
+    "student_0": {
+      "overall_mastery": 0.41813833045158133,
+      "mastery_variance": 0.010294362704399441,
+      "strongest_concepts": [
+        7,
+        0,
+        17
+      ],
+      "weakest_concepts": [
+        1,
+        10,
+        16
+      ],
+      "concept_clusters": {
+        "developing_cluster_0": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "weak_cluster_1": [
+          1
+        ],
+        "developing_cluster_2": [
+          0,
+          7,
+          17
+        ]
+      },
+      "learning_trajectory": {
+        "mastery_trend": 0.34662513619572116,
+        "consistency": 0.8985388611122493,
+        "potential_growth": 1.0,
+        "mastery_distribution": {
+          "low": 0.05555555555555555,
+          "medium": 0.9444444444444444,
+          "high": 0.0
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 1,
+          "mastery_level": 0.0,
+          "gap_severity": 0.5,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            4,
+            5,
+            7,
+            11,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.7368291616439819
+        },
+        {
+          "concept_id": 10,
+          "mastery_level": 0.43921867283515476,
+          "gap_severity": 0.060781327164845245,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.5791367085466737
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.44414048653001104,
+          "gap_severity": 0.055859513469988964,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.24796779231612548
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.4408038390913362,
+          "gap_severity": 0.05919616090866381,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "intervention_priority": 0.22342915679085396
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.43933326823988555,
+          "gap_severity": 0.060666731760114445,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.21943802600270407
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.44095467356827484,
+          "gap_severity": 0.059045326431725165,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.20609213564213552
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.4421975207180616,
+          "gap_severity": 0.05780247928193838,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.2040976682336414
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.43993617755884207,
+          "gap_severity": 0.06006382244115793,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.19009454916278692
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.44171135604622125,
+          "gap_severity": 0.05828864395377875,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.17810175941114803
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.44700414420232437,
+          "gap_severity": 0.05299585579767563,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.16443110071400743
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.4421586933910221,
+          "gap_severity": 0.057841306608977905,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.1593451664222035
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.4439441336839961,
+          "gap_severity": 0.0560558663160039,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17
+          ],
+          "intervention_priority": 0.15635805597725672
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.44098143693379643,
+          "gap_severity": 0.059018563066203567,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.14712770736085815
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.44144472923908507,
+          "gap_severity": 0.058555270760914935,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            1,
+            4,
+            5,
+            10,
+            17
+          ],
+          "intervention_priority": 0.14039677626333352
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.4409866896298014,
+          "gap_severity": 0.05901331037019858,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.12463960015416808
+        },
+        {
+          "concept_id": 17,
+          "mastery_level": 0.4506115399125134,
+          "gap_severity": 0.049388460087486596,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            1,
+            4,
+            5,
+            7,
+            10,
+            11
+          ],
+          "intervention_priority": 0.11901673762332633
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.4418772609089226,
+          "gap_severity": 0.0581227390910774,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.1118113422553448
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.4491853256392146,
+          "gap_severity": 0.050814674360785406,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.0798920092441141
+        }
+      ]
+    },
+    "student_1": {
+      "overall_mastery": 0.4469983695901715,
+      "mastery_variance": 0.001632073141889374,
+      "strongest_concepts": [
+        0,
+        17,
+        1
+      ],
+      "weakest_concepts": [
+        7,
+        10,
+        16
+      ],
+      "concept_clusters": {
+        "developing_cluster_0": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "developing_cluster_1": [
+          1
+        ],
+        "developing_cluster_2": [
+          0,
+          4,
+          17
+        ]
+      },
+      "learning_trajectory": {
+        "mastery_trend": -0.2667402078475946,
+        "consistency": 0.9596010749909187,
+        "potential_growth": 1.0,
+        "mastery_distribution": {
+          "low": 0.0,
+          "medium": 1.0,
+          "high": 0.0
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 10,
+          "mastery_level": 0.42130481592605523,
+          "gap_severity": 0.07869518407394477,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.7498235397107099
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.41035261491572306,
+          "gap_severity": 0.08964738508427694,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.37676253107822877
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.42597634541684465,
+          "gap_severity": 0.07402365458315535,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.35821029381786823
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.4259711856304399,
+          "gap_severity": 0.0740288143695601,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ],
+          "intervention_priority": 0.26777010103018345
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.43508949127998264,
+          "gap_severity": 0.06491050872001736,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16
+          ],
+          "intervention_priority": 0.23201520592487623
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.4323486722328186,
+          "gap_severity": 0.06765132776718141,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.22936544422383415
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.42780289292673446,
+          "gap_severity": 0.07219710707326554,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.221275186482235
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.4360206741929066,
+          "gap_severity": 0.06397932580709342,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.2018876584129705
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.44524182861315337,
+          "gap_severity": 0.05475817138684663,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "intervention_priority": 0.18787255714357004
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.4370570063269268,
+          "gap_severity": 0.06294299367307321,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.16710533264556565
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.4366054640054534,
+          "gap_severity": 0.06339453599454659,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            4,
+            5,
+            10
+          ],
+          "intervention_priority": 0.15199978363493663
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.4354756046046648,
+          "gap_severity": 0.06452439539533522,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.14794834554326067
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.43396968321218177,
+          "gap_severity": 0.06603031678781823,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.14606297365257745
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.4519141139167334,
+          "gap_severity": 0.04808588608326658,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15
+          ],
+          "intervention_priority": 0.1341271870733149
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.43722438501260924,
+          "gap_severity": 0.06277561498739076,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.12076212997543352
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.4547200790667152,
+          "gap_severity": 0.04527992093328481,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.07119014157387651
+        }
+      ]
+    },
+    "student_2": {
+      "overall_mastery": 0.6130554919110076,
+      "mastery_variance": 0.0005567951949136102,
+      "strongest_concepts": [
+        0,
+        17,
+        1
+      ],
+      "weakest_concepts": [
+        7,
+        10,
+        14
+      ],
+      "concept_clusters": {
+        "developing_cluster_0": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "developing_cluster_1": [
+          17
+        ],
+        "developing_cluster_2": [
+          1
+        ]
+      },
+      "learning_trajectory": {
+        "mastery_trend": -0.2424033477961821,
+        "consistency": 0.976403491891519,
+        "potential_growth": 1.0,
+        "mastery_distribution": {
+          "low": 0.0,
+          "medium": 1.0,
+          "high": 0.0
+        }
+      },
+      "knowledge_gaps": []
+    },
+    "student_3": {
+      "overall_mastery": 0.4680907867160699,
+      "mastery_variance": 0.01664732374833922,
+      "strongest_concepts": [
+        10,
+        16,
+        1
+      ],
+      "weakest_concepts": [
+        0,
+        7,
+        17
+      ],
+      "concept_clusters": {
+        "developing_cluster_0": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ],
+        "strong_cluster_1": [
+          1
+        ],
+        "developing_cluster_2": [
+          0,
+          7,
+          14,
+          17
+        ]
+      },
+      "learning_trajectory": {
+        "mastery_trend": -0.3467699536500513,
+        "consistency": 0.870975491675654,
+        "potential_growth": 0.9444444444444444,
+        "mastery_distribution": {
+          "low": 0.0,
+          "medium": 0.9444444444444444,
+          "high": 0.05555555555555555
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 10,
+          "mastery_level": 0.43875764604832523,
+          "gap_severity": 0.061242353951674766,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.5222871105338776
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.4350369299620706,
+          "gap_severity": 0.0649630700379294,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.3143649220865786
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.4323006927516946,
+          "gap_severity": 0.06769930724830542,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.28452098549372823
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.43767638041613716,
+          "gap_severity": 0.062323619583862844,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.23252631578520733
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.436716201750723,
+          "gap_severity": 0.06328379824927699,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17
+          ],
+          "intervention_priority": 0.22081777244740905
+        },
+        {
+          "concept_id": 17,
+          "mastery_level": 0.4339965400674269,
+          "gap_severity": 0.06600345993257312,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            7,
+            10,
+            11
+          ],
+          "intervention_priority": 0.19205743769865044
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.43756791221203256,
+          "gap_severity": 0.06243208778796744,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.19076210946965094
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.43891236130146816,
+          "gap_severity": 0.06108763869853184,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.1904166718500532
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.43825414267476515,
+          "gap_severity": 0.061745857325234854,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "intervention_priority": 0.18983059199711963
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.43741417158917684,
+          "gap_severity": 0.06258582841082316,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.18493285159921066
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.4313290092422596,
+          "gap_severity": 0.06867099075774041,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.1766371146665009
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.43796251194952984,
+          "gap_severity": 0.06203748805047016,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.16690600570904646
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.43848190288253147,
+          "gap_severity": 0.06151809711746853,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.1639380996015265
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.43795014375808383,
+          "gap_severity": 0.06204985624191617,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.14847944064414437
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.4378043173829257,
+          "gap_severity": 0.06219568261707431,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            10,
+            17
+          ],
+          "intervention_priority": 0.14290574022866714
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.43755377610723567,
+          "gap_severity": 0.06244622389276433,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.1388623409518427
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.4379195207928718,
+          "gap_severity": 0.062080479207128225,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.12490960005737449
+        }
+      ]
+    },
+    "student_4": {
+      "overall_mastery": 0.4909102270608155,
+      "mastery_variance": 0.015301747262643066,
+      "strongest_concepts": [
+        7,
+        10,
+        1
+      ],
+      "weakest_concepts": [
+        17,
+        0,
+        4
+      ],
+      "concept_clusters": {
+        "developing_cluster_0": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "strong_cluster_1": [
+          1
+        ],
+        "developing_cluster_2": [
+          0,
+          17
+        ]
+      },
+      "learning_trajectory": {
+        "mastery_trend": -0.3519015537693821,
+        "consistency": 0.8762997685424838,
+        "potential_growth": 0.9444444444444444,
+        "mastery_distribution": {
+          "low": 0.0,
+          "medium": 0.9444444444444444,
+          "high": 0.05555555555555555
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 10,
+          "mastery_level": 0.46855913691195933,
+          "gap_severity": 0.03144086308804067,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.26498993495511924
+        },
+        {
+          "concept_id": 17,
+          "mastery_level": 0.4348811816062048,
+          "gap_severity": 0.06511881839379519,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            7,
+            10,
+            11
+          ],
+          "intervention_priority": 0.19599517573877023
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.45916090566510254,
+          "gap_severity": 0.04083909433489746,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.16462035014461077
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.4639930625278097,
+          "gap_severity": 0.036006937472190303,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.16344026352838756
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.4560297346855673,
+          "gap_severity": 0.04397026531443271,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17
+          ],
+          "intervention_priority": 0.15782359136939694
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.45085644260982016,
+          "gap_severity": 0.04914355739017984,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.12640819778576606
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.46327449115227937,
+          "gap_severity": 0.036725508847720634,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "intervention_priority": 0.12392603679265014
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.46191299084303905,
+          "gap_severity": 0.03808700915696095,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.12015948212009832
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.4624143785829268,
+          "gap_severity": 0.03758562141707322,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.1110848285740325
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.46702317168085583,
+          "gap_severity": 0.03297682831914417,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.10608996353497382
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.4675398506503532,
+          "gap_severity": 0.032460149349646805,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.10396065106358471
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.4640115456463432,
+          "gap_severity": 0.035988454353656774,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.09682353938838555
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.46291013395311575,
+          "gap_severity": 0.037089866046884246,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.09617051846068633
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.4660795479120254,
+          "gap_severity": 0.03392045208797462,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.09039379814217537
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.46235475150452054,
+          "gap_severity": 0.037645248495479455,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            10,
+            17
+          ],
+          "intervention_priority": 0.08649671289019245
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.4619041317262921,
+          "gap_severity": 0.03809586827370792,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.08471419277752486
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.4634786294364641,
+          "gap_severity": 0.03652137056353588,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.06983102214031127
+        }
+      ]
+    }
+  }
+}

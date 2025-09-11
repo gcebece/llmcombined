@@ -1,0 +1,41 @@
+student_id,question_id,response_text,score
+S001,Q001,f'(x) = 6x + 2,1
+S001,Q002,I think it goes up and comes down,0
+S001,Q003,"2x = 8, so x = 4",1
+S001,Q004,"∫x²dx = x³/3, from 0 to 2 = 8/3",1
+S001,Q005,"F = ma, so F = 5 × 2 = 10N",1
+S001,Q006,"∫(2x+3)dx = x² + 3x, [0,5] = 25 + 15 = 40",1
+S001,Q007,"v = u + at, not sure about the numbers",0
+S001,Q008,"(x-2)(x-3) = 0, so x = 2 or x = 3",1
+S002,Q001,f'(x) = 6x + 2,1
+S002,Q002,h = v²/2g = 400/20 = 20m,1
+S002,Q003,"2x = 8, x = 4",1
+S002,Q004,"Area = ∫x²dx, but I forgot the formula",0
+S002,Q005,F = ma = 5 × 2 = 10N,1
+S002,Q006,Integration gives x² + 3x,0
+S002,Q007,v = 0 + 4×3 = 12 m/s,1
+S002,Q008,x² - 5x + 6 = (x-2)(x-3),1
+S003,Q001,"Derivative means slope, so maybe 6x?",0
+S003,Q002,"Using v² = u² + 2as, at max height v=0, so h = u²/2g = 400/20 = 20m",1
+S003,Q003,"2x + 5 = 13, so 2x = 8, x = 4",1
+S003,Q004,I don't know integration well,0
+S003,Q005,Newton's second law: F = ma = 5kg × 2m/s² = 10N,1
+S003,Q006,Integration is hard for me,0
+S003,Q007,v = u + at = 0 + 4×3 = 12 m/s,1
+S003,Q008,Quadratic equations are confusing,0
+S004,Q001,f'(x) = d/dx(3x² + 2x - 1) = 6x + 2,1
+S004,Q002,"At maximum height, v = 0. Using v² = u² - 2gh: 0 = 400 - 20h, h = 20m",1
+S004,Q003,2x + 5 = 13 → 2x = 8 → x = 4,1
+S004,Q004,∫₀² x² dx = [x³/3]₀² = 8/3 - 0 = 8/3,1
+S004,Q005,F = ma = 5 kg × 2 m/s² = 10 N,1
+S004,Q006,∫₀⁵ (2x + 3)dx = [x² + 3x]₀⁵ = 25 + 15 = 40,1
+S004,Q007,v = u + at = 0 + 4(3) = 12 m/s,1
+S004,Q008,"x² - 5x + 6 = (x-2)(x-3) = 0, so x = 2 or x = 3",1
+S005,Q001,I don't understand derivatives,0
+S005,Q002,The ball goes up then down,0
+S005,Q003,x = 4,1
+S005,Q004,Area under curve is hard,0
+S005,Q005,Force = 10 something,0
+S005,Q006,Integration is too difficult,0
+S005,Q007,Velocity increases with time,0
+S005,Q008,I can't solve quadratic equations,0

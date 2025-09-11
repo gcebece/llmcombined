@@ -1,0 +1,20 @@
+{
+  "n_questions": 8,
+  "n_students": 5,
+  "n_responses": 40,
+  "response_rate": 1.0,
+  "subjects": {
+    "Mathematics": 5,
+    "Physics": 3
+  },
+  "difficulty_levels": {},
+  "avg_responses_per_student": 8.0,
+  "avg_responses_per_question": 5.0,
+  "score_statistics": {
+    "mean": 0.625,
+    "std": 0.4902903378454601,
+    "min": "0",
+    "max": "1",
+    "accuracy": 0.625
+  }
+}

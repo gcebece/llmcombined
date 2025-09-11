@@ -1,0 +1,8 @@
+{
+  "sparsity": 0.95,
+  "avg_concepts_per_question": 0.9,
+  "std_concepts_per_question": 0.8602325267042626,
+  "avg_questions_per_concept": 2.0,
+  "std_questions_per_concept": 2.1081851067789197,
+  "concept_coverage": 1.0
+}

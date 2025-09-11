@@ -1,0 +1,28 @@
+{
+  "mathematics": [
+    "algebraic manipulation",
+    "calculus derivatives",
+    "derivative",
+    "linear equations",
+    "mass- acceleration equation",
+    "solving equations"
+  ],
+  "physics": [
+    "force analysis",
+    "force calculation"
+  ],
+  "chemistry": [],
+  "biology": [],
+  "general": [
+    "basic kinematics concept",
+    "integration",
+    "kinematics",
+    "linear coefficient",
+    "newton's law of universal gravitation",
+    "polynomial integration",
+    "quadratic formula",
+    "simple arithmetic",
+    "slope",
+    "understanding of projectile motion"
+  ]
+}

@@ -1,0 +1,3916 @@
+{
+  "overall_stats": {
+    "avg_mastery": 0.48743864114592916,
+    "std_mastery": 0.07517302242456401,
+    "min_mastery": 0.41813833045158133,
+    "max_mastery": 0.6130554919110076
+  },
+  "concept_stats": {
+    "algebraic manipulation": {
+      "avg_mastery": 0.4814124256272182,
+      "std_mastery": 0.07853304323122233,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "basic kinematics concept": {
+      "avg_mastery": 0.6574368974271095,
+      "std_mastery": 0.4099493682353392,
+      "students_mastered": "2",
+      "students_struggling": "1"
+    },
+    "calculus derivatives": {
+      "avg_mastery": 0.47687409933356595,
+      "std_mastery": 0.07331928133209488,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "derivative": {
+      "avg_mastery": 0.4758931094074468,
+      "std_mastery": 0.07272607836510121,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "force analysis": {
+      "avg_mastery": 0.4812385727175508,
+      "std_mastery": 0.0765830884262959,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "force calculation": {
+      "avg_mastery": 0.47950330521770435,
+      "std_mastery": 0.07519034094255975,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "integration": {
+      "avg_mastery": 0.47722842958712813,
+      "std_mastery": 0.07357164734082215,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "kinematics": {
+      "avg_mastery": 0.4689563416618059,
+      "std_mastery": 0.0695243777465621,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "linear coefficient": {
+      "avg_mastery": 0.4767451495447822,
+      "std_mastery": 0.07329946199058723,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "linear equations": {
+      "avg_mastery": 0.47715853668867536,
+      "std_mastery": 0.07343178011523131,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "mass- acceleration equation": {
+      "avg_mastery": 0.4729474535466022,
+      "std_mastery": 0.0713377214480613,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "newton's law of universal gravitation": {
+      "avg_mastery": 0.47709600465216245,
+      "std_mastery": 0.0735137840425645,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "polynomial integration": {
+      "avg_mastery": 0.47632188406196496,
+      "std_mastery": 0.0729823565377073,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "quadratic formula": {
+      "avg_mastery": 0.47466577839004814,
+      "std_mastery": 0.07202911934791406,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "simple arithmetic": {
+      "avg_mastery": 0.4737167834628889,
+      "std_mastery": 0.07167667818076527,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "slope": {
+      "avg_mastery": 0.47669256972753377,
+      "std_mastery": 0.07315627305417641,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "solving equations": {
+      "avg_mastery": 0.47420656941916056,
+      "std_mastery": 0.0717843962101719,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    },
+    "understanding of projectile motion": {
+      "avg_mastery": 0.4958016301533766,
+      "std_mastery": 0.09336197368200565,
+      "students_mastered": "0",
+      "students_struggling": "0"
+    }
+  },
+  "student_recommendations": {
+    "S001": {
+      "student_id": 0,
+      "overall_assessment": {
+        "mastery_level": 0.41813833045158133,
+        "consistency_score": 0.8985388611122493,
+        "growth_potential": 1.0
+      },
+      "concept_mastery": {
+        "algebraic manipulation": {
+          "mastery_score": 0.4491853256392146,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "2.0832548",
+              "distance": "-1.0832549"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.7275944",
+              "distance": "-0.7275943"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.6500386",
+              "distance": "-0.6500386"
+            }
+          ]
+        },
+        "basic kinematics concept": {
+          "mastery_score": 0.0,
+          "mastery_level": "Beginning",
+          "related_concepts": [
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "3.2380376",
+              "distance": "-2.2380376"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "2.093575",
+              "distance": "-1.0935749"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.2559067",
+              "distance": "-0.25590673"
+            }
+          ]
+        },
+        "calculus derivatives": {
+          "mastery_score": 0.44171135604622125,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "3.2997422",
+              "distance": "-2.2997422"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.587827",
+              "distance": "-0.58782697"
+            },
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "1.3865438",
+              "distance": "-0.38654372"
+            }
+          ]
+        },
+        "derivative": {
+          "mastery_score": 0.44095467356827484,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "3.297614",
+              "distance": "-2.297614"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.6377383",
+              "distance": "-0.63773835"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.4615363",
+              "distance": "-0.46153626"
+            }
+          ]
+        },
+        "force analysis": {
+          "mastery_score": 0.4439441336839961,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "3.194995",
+              "distance": "-2.194995"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.617707",
+              "distance": "-0.617707"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4966303",
+              "distance": "-0.49663034"
+            }
+          ]
+        },
+        "force calculation": {
+          "mastery_score": 0.4421975207180616,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "3.1601105",
+              "distance": "-2.1601105"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.8422428",
+              "distance": "-0.84224284"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4446249",
+              "distance": "-0.44462484"
+            }
+          ]
+        },
+        "integration": {
+          "mastery_score": 0.4418772609089226,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "2.9058452",
+              "distance": "-1.9058453"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "1.2510947",
+              "distance": "-0.25109467"
+            },
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.1119515",
+              "distance": "-0.11195144"
+            }
+          ]
+        },
+        "kinematics": {
+          "mastery_score": 0.44700414420232437,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "3.267565",
+              "distance": "-2.267565"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.8412158",
+              "distance": "-0.84121585"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.5717764",
+              "distance": "-0.57177633"
+            }
+          ]
+        },
+        "linear coefficient": {
+          "mastery_score": 0.44098143693379643,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.5073915",
+              "distance": "-1.5073913"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4258151",
+              "distance": "-0.42581517"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.1478001",
+              "distance": "-0.1478001"
+            }
+          ]
+        },
+        "linear equations": {
+          "mastery_score": 0.4421586933910221,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "2.8495073",
+              "distance": "-1.8495072"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "2.642873",
+              "distance": "-1.642873"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.5842742",
+              "distance": "-0.5842742"
+            }
+          ]
+        },
+        "mass- acceleration equation": {
+          "mastery_score": 0.43921867283515476,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.9823843",
+              "distance": "-0.9823843"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.5989906",
+              "distance": "-0.59899056"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.4135225",
+              "distance": "-0.41352254"
+            }
+          ]
+        },
+        "newton's law of universal gravitation": {
+          "mastery_score": 0.44144472923908507,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "mass- acceleration equation",
+              "relationship_strength": "1.5285537",
+              "distance": "-0.5285538"
+            },
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "1.2020166",
+              "distance": "-0.20201656"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.0658209",
+              "distance": "-0.06582099"
+            }
+          ]
+        },
+        "polynomial integration": {
+          "mastery_score": 0.4409866896298014,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "integration",
+              "relationship_strength": "2.8937092",
+              "distance": "-1.8937091"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "0.99021286",
+              "distance": "0.009787116"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "0.8994388",
+              "distance": "0.1005612"
+            }
+          ]
+        },
+        "quadratic formula": {
+          "mastery_score": 0.43993617755884207,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.4746447",
+              "distance": "-0.4746447"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.4681053",
+              "distance": "-0.46810532"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.3287628",
+              "distance": "-0.32876277"
+            }
+          ]
+        },
+        "simple arithmetic": {
+          "mastery_score": 0.44414048653001104,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.9492681",
+              "distance": "-0.9492681"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.6107643",
+              "distance": "-0.61076427"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4720719",
+              "distance": "-0.47207192"
+            }
+          ]
+        },
+        "slope": {
+          "mastery_score": 0.4408038390913362,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.5134604",
+              "distance": "-0.51346034"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.359146",
+              "distance": "-0.35914597"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.2998103",
+              "distance": "-0.29981026"
+            }
+          ]
+        },
+        "solving equations": {
+          "mastery_score": 0.43933326823988555,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.4645734",
+              "distance": "-1.4645735"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.8254316",
+              "distance": "-0.82543164"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.7953322",
+              "distance": "-0.79533225"
+            }
+          ]
+        },
+        "understanding of projectile motion": {
+          "mastery_score": 0.4506115399125134,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "1.7356981",
+              "distance": "-0.7356981"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.3099952",
+              "distance": "-0.30999517"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "0.93537897",
+              "distance": "0.06462103"
+            }
+          ]
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 1,
+          "mastery_level": 0.0,
+          "gap_severity": 0.5,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            4,
+            5,
+            7,
+            11,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.7368291616439819
+        },
+        {
+          "concept_id": 10,
+          "mastery_level": 0.43921867283515476,
+          "gap_severity": 0.060781327164845245,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.5791367085466737
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.44414048653001104,
+          "gap_severity": 0.055859513469988964,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.24796779231612548
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.4408038390913362,
+          "gap_severity": 0.05919616090866381,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "intervention_priority": 0.22342915679085396
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.43933326823988555,
+          "gap_severity": 0.060666731760114445,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.21943802600270407
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.44095467356827484,
+          "gap_severity": 0.059045326431725165,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.20609213564213552
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.4421975207180616,
+          "gap_severity": 0.05780247928193838,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.2040976682336414
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.43993617755884207,
+          "gap_severity": 0.06006382244115793,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.19009454916278692
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.44171135604622125,
+          "gap_severity": 0.05828864395377875,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.17810175941114803
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.44700414420232437,
+          "gap_severity": 0.05299585579767563,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.16443110071400743
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.4421586933910221,
+          "gap_severity": 0.057841306608977905,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.1593451664222035
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.4439441336839961,
+          "gap_severity": 0.0560558663160039,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17
+          ],
+          "intervention_priority": 0.15635805597725672
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.44098143693379643,
+          "gap_severity": 0.059018563066203567,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.14712770736085815
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.44144472923908507,
+          "gap_severity": 0.058555270760914935,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            1,
+            4,
+            5,
+            10,
+            17
+          ],
+          "intervention_priority": 0.14039677626333352
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.4409866896298014,
+          "gap_severity": 0.05901331037019858,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.12463960015416808
+        },
+        {
+          "concept_id": 17,
+          "mastery_level": 0.4506115399125134,
+          "gap_severity": 0.049388460087486596,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            1,
+            4,
+            5,
+            7,
+            10,
+            11
+          ],
+          "intervention_priority": 0.11901673762332633
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.4418772609089226,
+          "gap_severity": 0.0581227390910774,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.1118113422553448
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.4491853256392146,
+          "gap_severity": 0.050814674360785406,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.0798920092441141
+        }
+      ],
+      "learning_recommendations": [
+        {
+          "concept": "basic kinematics concept",
+          "current_mastery": 0.0,
+          "target_mastery": 0.7,
+          "recommendation_type": "Intensive Intervention",
+          "suggested_activities": [
+            "Review fundamental concepts",
+            "Work through guided examples",
+            "Complete prerequisite modules",
+            "Schedule one-on-one tutoring"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "force analysis",
+            "force calculation",
+            "kinematics"
+          ]
+        },
+        {
+          "concept": "mass- acceleration equation",
+          "current_mastery": 0.43921867283515476,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "simple arithmetic",
+          "current_mastery": 0.44414048653001104,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "linear coefficient",
+            "linear equations"
+          ]
+        },
+        {
+          "concept": "slope",
+          "current_mastery": 0.4408038390913362,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "solving equations",
+          "current_mastery": 0.43933326823988555,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "integration",
+            "linear coefficient"
+          ]
+        }
+      ],
+      "intervention_priorities": [
+        {
+          "concept": "basic kinematics concept",
+          "priority_score": 0.7368291616439819,
+          "urgency_level": "High",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "4-6 weeks"
+        },
+        {
+          "concept": "mass- acceleration equation",
+          "priority_score": 0.5791367085466737,
+          "urgency_level": "Medium",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "simple arithmetic",
+          "priority_score": 0.24796779231612548,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        }
+      ]
+    },
+    "S002": {
+      "student_id": 1,
+      "overall_assessment": {
+        "mastery_level": 0.4469983695901715,
+        "consistency_score": 0.9596010749909187,
+        "growth_potential": 1.0
+      },
+      "concept_mastery": {
+        "algebraic manipulation": {
+          "mastery_score": 0.4547200790667152,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "2.0832548",
+              "distance": "-1.0832549"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.7275944",
+              "distance": "-0.7275943"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.6500386",
+              "distance": "-0.6500386"
+            }
+          ]
+        },
+        "basic kinematics concept": {
+          "mastery_score": 0.5939517530487823,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "3.2380376",
+              "distance": "-2.2380376"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "2.093575",
+              "distance": "-1.0935749"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.2559067",
+              "distance": "-0.25590673"
+            }
+          ]
+        },
+        "calculus derivatives": {
+          "mastery_score": 0.4360206741929066,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "3.2997422",
+              "distance": "-2.2997422"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.587827",
+              "distance": "-0.58782697"
+            },
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "1.3865438",
+              "distance": "-0.38654372"
+            }
+          ]
+        },
+        "derivative": {
+          "mastery_score": 0.4323486722328186,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "3.297614",
+              "distance": "-2.297614"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.6377383",
+              "distance": "-0.63773835"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.4615363",
+              "distance": "-0.46153626"
+            }
+          ]
+        },
+        "force analysis": {
+          "mastery_score": 0.4519141139167334,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "3.194995",
+              "distance": "-2.194995"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.617707",
+              "distance": "-0.617707"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4966303",
+              "distance": "-0.49663034"
+            }
+          ]
+        },
+        "force calculation": {
+          "mastery_score": 0.44524182861315337,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "3.1601105",
+              "distance": "-2.1601105"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.8422428",
+              "distance": "-0.84224284"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4446249",
+              "distance": "-0.44462484"
+            }
+          ]
+        },
+        "integration": {
+          "mastery_score": 0.43722438501260924,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "2.9058452",
+              "distance": "-1.9058453"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "1.2510947",
+              "distance": "-0.25109467"
+            },
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.1119515",
+              "distance": "-0.11195144"
+            }
+          ]
+        },
+        "kinematics": {
+          "mastery_score": 0.41035261491572306,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "3.267565",
+              "distance": "-2.267565"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.8412158",
+              "distance": "-0.84121585"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.5717764",
+              "distance": "-0.57177633"
+            }
+          ]
+        },
+        "linear coefficient": {
+          "mastery_score": 0.4354756046046648,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.5073915",
+              "distance": "-1.5073913"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4258151",
+              "distance": "-0.42581517"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.1478001",
+              "distance": "-0.1478001"
+            }
+          ]
+        },
+        "linear equations": {
+          "mastery_score": 0.4370570063269268,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "2.8495073",
+              "distance": "-1.8495072"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "2.642873",
+              "distance": "-1.642873"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.5842742",
+              "distance": "-0.5842742"
+            }
+          ]
+        },
+        "mass- acceleration equation": {
+          "mastery_score": 0.42130481592605523,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.9823843",
+              "distance": "-0.9823843"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.5989906",
+              "distance": "-0.59899056"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.4135225",
+              "distance": "-0.41352254"
+            }
+          ]
+        },
+        "newton's law of universal gravitation": {
+          "mastery_score": 0.4366054640054534,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "mass- acceleration equation",
+              "relationship_strength": "1.5285537",
+              "distance": "-0.5285538"
+            },
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "1.2020166",
+              "distance": "-0.20201656"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.0658209",
+              "distance": "-0.06582099"
+            }
+          ]
+        },
+        "polynomial integration": {
+          "mastery_score": 0.43396968321218177,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "integration",
+              "relationship_strength": "2.8937092",
+              "distance": "-1.8937091"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "0.99021286",
+              "distance": "0.009787116"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "0.8994388",
+              "distance": "0.1005612"
+            }
+          ]
+        },
+        "quadratic formula": {
+          "mastery_score": 0.42780289292673446,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.4746447",
+              "distance": "-0.4746447"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.4681053",
+              "distance": "-0.46810532"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.3287628",
+              "distance": "-0.32876277"
+            }
+          ]
+        },
+        "simple arithmetic": {
+          "mastery_score": 0.42597634541684465,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.9492681",
+              "distance": "-0.9492681"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.6107643",
+              "distance": "-0.61076427"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4720719",
+              "distance": "-0.47207192"
+            }
+          ]
+        },
+        "slope": {
+          "mastery_score": 0.43508949127998264,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.5134604",
+              "distance": "-0.51346034"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.359146",
+              "distance": "-0.35914597"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.2998103",
+              "distance": "-0.29981026"
+            }
+          ]
+        },
+        "solving equations": {
+          "mastery_score": 0.4259711856304399,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.4645734",
+              "distance": "-1.4645735"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.8254316",
+              "distance": "-0.82543164"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.7953322",
+              "distance": "-0.79533225"
+            }
+          ]
+        },
+        "understanding of projectile motion": {
+          "mastery_score": 0.5049440422943611,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "1.7356981",
+              "distance": "-0.7356981"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.3099952",
+              "distance": "-0.30999517"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "0.93537897",
+              "distance": "0.06462103"
+            }
+          ]
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 10,
+          "mastery_level": 0.42130481592605523,
+          "gap_severity": 0.07869518407394477,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.7498235397107099
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.41035261491572306,
+          "gap_severity": 0.08964738508427694,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.37676253107822877
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.42597634541684465,
+          "gap_severity": 0.07402365458315535,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.35821029381786823
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.4259711856304399,
+          "gap_severity": 0.0740288143695601,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ],
+          "intervention_priority": 0.26777010103018345
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.43508949127998264,
+          "gap_severity": 0.06491050872001736,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16
+          ],
+          "intervention_priority": 0.23201520592487623
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.4323486722328186,
+          "gap_severity": 0.06765132776718141,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.22936544422383415
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.42780289292673446,
+          "gap_severity": 0.07219710707326554,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.221275186482235
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.4360206741929066,
+          "gap_severity": 0.06397932580709342,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.2018876584129705
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.44524182861315337,
+          "gap_severity": 0.05475817138684663,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "intervention_priority": 0.18787255714357004
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.4370570063269268,
+          "gap_severity": 0.06294299367307321,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.16710533264556565
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.4366054640054534,
+          "gap_severity": 0.06339453599454659,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            4,
+            5,
+            10
+          ],
+          "intervention_priority": 0.15199978363493663
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.4354756046046648,
+          "gap_severity": 0.06452439539533522,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.14794834554326067
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.43396968321218177,
+          "gap_severity": 0.06603031678781823,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.14606297365257745
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.4519141139167334,
+          "gap_severity": 0.04808588608326658,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15
+          ],
+          "intervention_priority": 0.1341271870733149
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.43722438501260924,
+          "gap_severity": 0.06277561498739076,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.12076212997543352
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.4547200790667152,
+          "gap_severity": 0.04527992093328481,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.07119014157387651
+        }
+      ],
+      "learning_recommendations": [
+        {
+          "concept": "mass- acceleration equation",
+          "current_mastery": 0.42130481592605523,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "kinematics",
+          "current_mastery": 0.41035261491572306,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "basic kinematics concept",
+            "calculus derivatives",
+            "derivative"
+          ]
+        },
+        {
+          "concept": "simple arithmetic",
+          "current_mastery": 0.42597634541684465,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "linear coefficient",
+            "linear equations"
+          ]
+        },
+        {
+          "concept": "solving equations",
+          "current_mastery": 0.4259711856304399,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "integration",
+            "linear coefficient"
+          ]
+        },
+        {
+          "concept": "slope",
+          "current_mastery": 0.43508949127998264,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        }
+      ],
+      "intervention_priorities": [
+        {
+          "concept": "mass- acceleration equation",
+          "priority_score": 0.7498235397107099,
+          "urgency_level": "High",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "kinematics",
+          "priority_score": 0.37676253107822877,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "simple arithmetic",
+          "priority_score": 0.35821029381786823,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        }
+      ]
+    },
+    "S003": {
+      "student_id": 2,
+      "overall_assessment": {
+        "mastery_level": 0.6130554919110076,
+        "consistency_score": 0.976403491891519,
+        "growth_potential": 1.0
+      },
+      "concept_mastery": {
+        "algebraic manipulation": {
+          "mastery_score": 0.6209712715780812,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "2.0832548",
+              "distance": "-1.0832549"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.7275944",
+              "distance": "-0.7275943"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.6500386",
+              "distance": "-0.6500386"
+            }
+          ]
+        },
+        "basic kinematics concept": {
+          "mastery_score": 0.6932327340867654,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "3.2380376",
+              "distance": "-2.2380376"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "2.093575",
+              "distance": "-1.0935749"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.2559067",
+              "distance": "-0.25590673"
+            }
+          ]
+        },
+        "calculus derivatives": {
+          "mastery_score": 0.6066561756337426,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "3.2997422",
+              "distance": "-2.2997422"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.587827",
+              "distance": "-0.58782697"
+            },
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "1.3865438",
+              "distance": "-0.38654372"
+            }
+          ]
+        },
+        "derivative": {
+          "mastery_score": 0.6041881436402673,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "3.297614",
+              "distance": "-2.297614"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.6377383",
+              "distance": "-0.63773835"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.4615363",
+              "distance": "-0.46153626"
+            }
+          ]
+        },
+        "force analysis": {
+          "mastery_score": 0.6175886795507339,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "3.194995",
+              "distance": "-2.194995"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.617707",
+              "distance": "-0.617707"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4966303",
+              "distance": "-0.49663034"
+            }
+          ]
+        },
+        "force calculation": {
+          "mastery_score": 0.6132398906760668,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "3.1601105",
+              "distance": "-2.1601105"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.8422428",
+              "distance": "-0.84224284"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4446249",
+              "distance": "-0.44462484"
+            }
+          ]
+        },
+        "integration": {
+          "mastery_score": 0.607582594180581,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "2.9058452",
+              "distance": "-1.9058453"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "1.2510947",
+              "distance": "-0.25109467"
+            },
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.1119515",
+              "distance": "-0.11195144"
+            }
+          ]
+        },
+        "kinematics": {
+          "mastery_score": 0.5875844057889346,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "3.267565",
+              "distance": "-2.267565"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.8412158",
+              "distance": "-0.84121585"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.5717764",
+              "distance": "-0.57177633"
+            }
+          ]
+        },
+        "linear coefficient": {
+          "mastery_score": 0.6064084284742501,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.5073915",
+              "distance": "-1.5073913"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4258151",
+              "distance": "-0.42581517"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.1478001",
+              "distance": "-0.1478001"
+            }
+          ]
+        },
+        "linear equations": {
+          "mastery_score": 0.607249821293212,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "2.8495073",
+              "distance": "-1.8495072"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "2.642873",
+              "distance": "-1.642873"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.5842742",
+              "distance": "-0.5842742"
+            }
+          ]
+        },
+        "mass- acceleration equation": {
+          "mastery_score": 0.5968969960115165,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.9823843",
+              "distance": "-0.9823843"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.5989906",
+              "distance": "-0.59899056"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.4135225",
+              "distance": "-0.41352254"
+            }
+          ]
+        },
+        "newton's law of universal gravitation": {
+          "mastery_score": 0.6072707611288273,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "mass- acceleration equation",
+              "relationship_strength": "1.5285537",
+              "distance": "-0.5285538"
+            },
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "1.2020166",
+              "distance": "-0.20201656"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.0658209",
+              "distance": "-0.06582099"
+            }
+          ]
+        },
+        "polynomial integration": {
+          "mastery_score": 0.6052548972385059,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "integration",
+              "relationship_strength": "2.8937092",
+              "distance": "-1.8937091"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "0.99021286",
+              "distance": "0.009787116"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "0.8994388",
+              "distance": "0.1005612"
+            }
+          ]
+        },
+        "quadratic formula": {
+          "mastery_score": 0.6010283706701072,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.4746447",
+              "distance": "-0.4746447"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.4681053",
+              "distance": "-0.46810532"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.3287628",
+              "distance": "-0.32876277"
+            }
+          ]
+        },
+        "simple arithmetic": {
+          "mastery_score": 0.5994370928777084,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.9492681",
+              "distance": "-0.9492681"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.6107643",
+              "distance": "-0.61076427"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4720719",
+              "distance": "-0.47207192"
+            }
+          ]
+        },
+        "slope": {
+          "mastery_score": 0.6060408844393054,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.5134604",
+              "distance": "-0.51346034"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.359146",
+              "distance": "-0.35914597"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.2998103",
+              "distance": "-0.29981026"
+            }
+          ]
+        },
+        "solving equations": {
+          "mastery_score": 0.5997928602431534,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.4645734",
+              "distance": "-1.4645735"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.8254316",
+              "distance": "-0.82543164"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.7953322",
+              "distance": "-0.79533225"
+            }
+          ]
+        },
+        "understanding of projectile motion": {
+          "mastery_score": 0.6545748468863763,
+          "mastery_level": "Proficient",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "1.7356981",
+              "distance": "-0.7356981"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.3099952",
+              "distance": "-0.30999517"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "0.93537897",
+              "distance": "0.06462103"
+            }
+          ]
+        }
+      },
+      "knowledge_gaps": [],
+      "learning_recommendations": [],
+      "intervention_priorities": []
+    },
+    "S004": {
+      "student_id": 3,
+      "overall_assessment": {
+        "mastery_level": 0.4680907867160699,
+        "consistency_score": 0.870975491675654,
+        "growth_potential": 0.9444444444444444
+      },
+      "concept_mastery": {
+        "algebraic manipulation": {
+          "mastery_score": 0.4313290092422596,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "2.0832548",
+              "distance": "-1.0832549"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.7275944",
+              "distance": "-0.7275943"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.6500386",
+              "distance": "-0.6500386"
+            }
+          ]
+        },
+        "basic kinematics concept": {
+          "mastery_score": 1.0,
+          "mastery_level": "Advanced",
+          "related_concepts": [
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "3.2380376",
+              "distance": "-2.2380376"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "2.093575",
+              "distance": "-1.0935749"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.2559067",
+              "distance": "-0.25590673"
+            }
+          ]
+        },
+        "calculus derivatives": {
+          "mastery_score": 0.43756791221203256,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "3.2997422",
+              "distance": "-2.2997422"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.587827",
+              "distance": "-0.58782697"
+            },
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "1.3865438",
+              "distance": "-0.38654372"
+            }
+          ]
+        },
+        "derivative": {
+          "mastery_score": 0.43796251194952984,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "3.297614",
+              "distance": "-2.297614"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.6377383",
+              "distance": "-0.63773835"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.4615363",
+              "distance": "-0.46153626"
+            }
+          ]
+        },
+        "force analysis": {
+          "mastery_score": 0.436716201750723,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "3.194995",
+              "distance": "-2.194995"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.617707",
+              "distance": "-0.617707"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4966303",
+              "distance": "-0.49663034"
+            }
+          ]
+        },
+        "force calculation": {
+          "mastery_score": 0.43767638041613716,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "3.1601105",
+              "distance": "-2.1601105"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.8422428",
+              "distance": "-0.84224284"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4446249",
+              "distance": "-0.44462484"
+            }
+          ]
+        },
+        "integration": {
+          "mastery_score": 0.43755377610723567,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "2.9058452",
+              "distance": "-1.9058453"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "1.2510947",
+              "distance": "-0.25109467"
+            },
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.1119515",
+              "distance": "-0.11195144"
+            }
+          ]
+        },
+        "kinematics": {
+          "mastery_score": 0.4323006927516946,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "3.267565",
+              "distance": "-2.267565"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.8412158",
+              "distance": "-0.84121585"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.5717764",
+              "distance": "-0.57177633"
+            }
+          ]
+        },
+        "linear coefficient": {
+          "mastery_score": 0.43795014375808383,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.5073915",
+              "distance": "-1.5073913"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4258151",
+              "distance": "-0.42581517"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.1478001",
+              "distance": "-0.1478001"
+            }
+          ]
+        },
+        "linear equations": {
+          "mastery_score": 0.43741417158917684,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "2.8495073",
+              "distance": "-1.8495072"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "2.642873",
+              "distance": "-1.642873"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.5842742",
+              "distance": "-0.5842742"
+            }
+          ]
+        },
+        "mass- acceleration equation": {
+          "mastery_score": 0.43875764604832523,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.9823843",
+              "distance": "-0.9823843"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.5989906",
+              "distance": "-0.59899056"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.4135225",
+              "distance": "-0.41352254"
+            }
+          ]
+        },
+        "newton's law of universal gravitation": {
+          "mastery_score": 0.4378043173829257,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "mass- acceleration equation",
+              "relationship_strength": "1.5285537",
+              "distance": "-0.5285538"
+            },
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "1.2020166",
+              "distance": "-0.20201656"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.0658209",
+              "distance": "-0.06582099"
+            }
+          ]
+        },
+        "polynomial integration": {
+          "mastery_score": 0.4379195207928718,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "integration",
+              "relationship_strength": "2.8937092",
+              "distance": "-1.8937091"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "0.99021286",
+              "distance": "0.009787116"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "0.8994388",
+              "distance": "0.1005612"
+            }
+          ]
+        },
+        "quadratic formula": {
+          "mastery_score": 0.43848190288253147,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.4746447",
+              "distance": "-0.4746447"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.4681053",
+              "distance": "-0.46810532"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.3287628",
+              "distance": "-0.32876277"
+            }
+          ]
+        },
+        "simple arithmetic": {
+          "mastery_score": 0.4350369299620706,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.9492681",
+              "distance": "-0.9492681"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.6107643",
+              "distance": "-0.61076427"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4720719",
+              "distance": "-0.47207192"
+            }
+          ]
+        },
+        "slope": {
+          "mastery_score": 0.43825414267476515,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.5134604",
+              "distance": "-0.51346034"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.359146",
+              "distance": "-0.35914597"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.2998103",
+              "distance": "-0.29981026"
+            }
+          ]
+        },
+        "solving equations": {
+          "mastery_score": 0.43891236130146816,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.4645734",
+              "distance": "-1.4645735"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.8254316",
+              "distance": "-0.82543164"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.7953322",
+              "distance": "-0.79533225"
+            }
+          ]
+        },
+        "understanding of projectile motion": {
+          "mastery_score": 0.4339965400674269,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "1.7356981",
+              "distance": "-0.7356981"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.3099952",
+              "distance": "-0.30999517"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "0.93537897",
+              "distance": "0.06462103"
+            }
+          ]
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 10,
+          "mastery_level": 0.43875764604832523,
+          "gap_severity": 0.061242353951674766,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.5222871105338776
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.4350369299620706,
+          "gap_severity": 0.0649630700379294,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.3143649220865786
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.4323006927516946,
+          "gap_severity": 0.06769930724830542,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.28452098549372823
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.43767638041613716,
+          "gap_severity": 0.062323619583862844,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.23252631578520733
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.436716201750723,
+          "gap_severity": 0.06328379824927699,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17
+          ],
+          "intervention_priority": 0.22081777244740905
+        },
+        {
+          "concept_id": 17,
+          "mastery_level": 0.4339965400674269,
+          "gap_severity": 0.06600345993257312,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            7,
+            10,
+            11
+          ],
+          "intervention_priority": 0.19205743769865044
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.43756791221203256,
+          "gap_severity": 0.06243208778796744,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.19076210946965094
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.43891236130146816,
+          "gap_severity": 0.06108763869853184,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.1904166718500532
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.43825414267476515,
+          "gap_severity": 0.061745857325234854,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "intervention_priority": 0.18983059199711963
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.43741417158917684,
+          "gap_severity": 0.06258582841082316,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.18493285159921066
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.4313290092422596,
+          "gap_severity": 0.06867099075774041,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.1766371146665009
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.43796251194952984,
+          "gap_severity": 0.06203748805047016,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.16690600570904646
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.43848190288253147,
+          "gap_severity": 0.06151809711746853,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.1639380996015265
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.43795014375808383,
+          "gap_severity": 0.06204985624191617,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.14847944064414437
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.4378043173829257,
+          "gap_severity": 0.06219568261707431,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            10,
+            17
+          ],
+          "intervention_priority": 0.14290574022866714
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.43755377610723567,
+          "gap_severity": 0.06244622389276433,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.1388623409518427
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.4379195207928718,
+          "gap_severity": 0.062080479207128225,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.12490960005737449
+        }
+      ],
+      "learning_recommendations": [
+        {
+          "concept": "mass- acceleration equation",
+          "current_mastery": 0.43875764604832523,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "simple arithmetic",
+          "current_mastery": 0.4350369299620706,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "linear coefficient",
+            "linear equations"
+          ]
+        },
+        {
+          "concept": "kinematics",
+          "current_mastery": 0.4323006927516946,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "basic kinematics concept",
+            "calculus derivatives",
+            "derivative"
+          ]
+        },
+        {
+          "concept": "force calculation",
+          "current_mastery": 0.43767638041613716,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "force analysis",
+          "current_mastery": 0.436716201750723,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "basic kinematics concept",
+            "calculus derivatives",
+            "derivative"
+          ]
+        }
+      ],
+      "intervention_priorities": [
+        {
+          "concept": "mass- acceleration equation",
+          "priority_score": 0.5222871105338776,
+          "urgency_level": "Medium",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "simple arithmetic",
+          "priority_score": 0.3143649220865786,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "kinematics",
+          "priority_score": 0.28452098549372823,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        }
+      ]
+    },
+    "S005": {
+      "student_id": 4,
+      "overall_assessment": {
+        "mastery_level": 0.4909102270608155,
+        "consistency_score": 0.8762997685424838,
+        "growth_potential": 0.9444444444444444
+      },
+      "concept_mastery": {
+        "algebraic manipulation": {
+          "mastery_score": 0.45085644260982016,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "2.0832548",
+              "distance": "-1.0832549"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.7275944",
+              "distance": "-0.7275943"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.6500386",
+              "distance": "-0.6500386"
+            }
+          ]
+        },
+        "basic kinematics concept": {
+          "mastery_score": 1.0,
+          "mastery_level": "Advanced",
+          "related_concepts": [
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "3.2380376",
+              "distance": "-2.2380376"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "2.093575",
+              "distance": "-1.0935749"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.2559067",
+              "distance": "-0.25590673"
+            }
+          ]
+        },
+        "calculus derivatives": {
+          "mastery_score": 0.4624143785829268,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "3.2997422",
+              "distance": "-2.2997422"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.587827",
+              "distance": "-0.58782697"
+            },
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "1.3865438",
+              "distance": "-0.38654372"
+            }
+          ]
+        },
+        "derivative": {
+          "mastery_score": 0.4640115456463432,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "3.297614",
+              "distance": "-2.297614"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.6377383",
+              "distance": "-0.63773835"
+            },
+            {
+              "concept_name": "integration",
+              "relationship_strength": "1.4615363",
+              "distance": "-0.46153626"
+            }
+          ]
+        },
+        "force analysis": {
+          "mastery_score": 0.4560297346855673,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "3.194995",
+              "distance": "-2.194995"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.617707",
+              "distance": "-0.617707"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4966303",
+              "distance": "-0.49663034"
+            }
+          ]
+        },
+        "force calculation": {
+          "mastery_score": 0.45916090566510254,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "3.1601105",
+              "distance": "-2.1601105"
+            },
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.8422428",
+              "distance": "-0.84224284"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.4446249",
+              "distance": "-0.44462484"
+            }
+          ]
+        },
+        "integration": {
+          "mastery_score": 0.4619041317262921,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "polynomial integration",
+              "relationship_strength": "2.9058452",
+              "distance": "-1.9058453"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "1.2510947",
+              "distance": "-0.25109467"
+            },
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.1119515",
+              "distance": "-0.11195144"
+            }
+          ]
+        },
+        "kinematics": {
+          "mastery_score": 0.4675398506503532,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "3.267565",
+              "distance": "-2.267565"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.8412158",
+              "distance": "-0.84121585"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.5717764",
+              "distance": "-0.57177633"
+            }
+          ]
+        },
+        "linear coefficient": {
+          "mastery_score": 0.46291013395311575,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.5073915",
+              "distance": "-1.5073913"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4258151",
+              "distance": "-0.42581517"
+            },
+            {
+              "concept_name": "slope",
+              "relationship_strength": "1.1478001",
+              "distance": "-0.1478001"
+            }
+          ]
+        },
+        "linear equations": {
+          "mastery_score": 0.46191299084303905,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "2.8495073",
+              "distance": "-1.8495072"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "2.642873",
+              "distance": "-1.642873"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.5842742",
+              "distance": "-0.5842742"
+            }
+          ]
+        },
+        "mass- acceleration equation": {
+          "mastery_score": 0.46855913691195933,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "newton's law of universal gravitation",
+              "relationship_strength": "1.9823843",
+              "distance": "-0.9823843"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.5989906",
+              "distance": "-0.59899056"
+            },
+            {
+              "concept_name": "understanding of projectile motion",
+              "relationship_strength": "1.4135225",
+              "distance": "-0.41352254"
+            }
+          ]
+        },
+        "newton's law of universal gravitation": {
+          "mastery_score": 0.46235475150452054,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "mass- acceleration equation",
+              "relationship_strength": "1.5285537",
+              "distance": "-0.5285538"
+            },
+            {
+              "concept_name": "force calculation",
+              "relationship_strength": "1.2020166",
+              "distance": "-0.20201656"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "1.0658209",
+              "distance": "-0.06582099"
+            }
+          ]
+        },
+        "polynomial integration": {
+          "mastery_score": 0.4634786294364641,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "integration",
+              "relationship_strength": "2.8937092",
+              "distance": "-1.8937091"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "0.99021286",
+              "distance": "0.009787116"
+            },
+            {
+              "concept_name": "calculus derivatives",
+              "relationship_strength": "0.8994388",
+              "distance": "0.1005612"
+            }
+          ]
+        },
+        "quadratic formula": {
+          "mastery_score": 0.4660795479120254,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.4746447",
+              "distance": "-0.4746447"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.4681053",
+              "distance": "-0.46810532"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.3287628",
+              "distance": "-0.32876277"
+            }
+          ]
+        },
+        "simple arithmetic": {
+          "mastery_score": 0.4639930625278097,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.9492681",
+              "distance": "-0.9492681"
+            },
+            {
+              "concept_name": "solving equations",
+              "relationship_strength": "1.6107643",
+              "distance": "-0.61076427"
+            },
+            {
+              "concept_name": "quadratic formula",
+              "relationship_strength": "1.4720719",
+              "distance": "-0.47207192"
+            }
+          ]
+        },
+        "slope": {
+          "mastery_score": 0.46327449115227937,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "derivative",
+              "relationship_strength": "1.5134604",
+              "distance": "-0.51346034"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.359146",
+              "distance": "-0.35914597"
+            },
+            {
+              "concept_name": "linear coefficient",
+              "relationship_strength": "1.2998103",
+              "distance": "-0.29981026"
+            }
+          ]
+        },
+        "solving equations": {
+          "mastery_score": 0.46702317168085583,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "linear equations",
+              "relationship_strength": "2.4645734",
+              "distance": "-1.4645735"
+            },
+            {
+              "concept_name": "simple arithmetic",
+              "relationship_strength": "1.8254316",
+              "distance": "-0.82543164"
+            },
+            {
+              "concept_name": "algebraic manipulation",
+              "relationship_strength": "1.7953322",
+              "distance": "-0.79533225"
+            }
+          ]
+        },
+        "understanding of projectile motion": {
+          "mastery_score": 0.4348811816062048,
+          "mastery_level": "Developing",
+          "related_concepts": [
+            {
+              "concept_name": "basic kinematics concept",
+              "relationship_strength": "1.7356981",
+              "distance": "-0.7356981"
+            },
+            {
+              "concept_name": "kinematics",
+              "relationship_strength": "1.3099952",
+              "distance": "-0.30999517"
+            },
+            {
+              "concept_name": "force analysis",
+              "relationship_strength": "0.93537897",
+              "distance": "0.06462103"
+            }
+          ]
+        }
+      },
+      "knowledge_gaps": [
+        {
+          "concept_id": 10,
+          "mastery_level": 0.46855913691195933,
+          "gap_severity": 0.03144086308804067,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.26498993495511924
+        },
+        {
+          "concept_id": 17,
+          "mastery_level": 0.4348811816062048,
+          "gap_severity": 0.06511881839379519,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            7,
+            10,
+            11
+          ],
+          "intervention_priority": 0.19599517573877023
+        },
+        {
+          "concept_id": 5,
+          "mastery_level": 0.45916090566510254,
+          "gap_severity": 0.04083909433489746,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.16462035014461077
+        },
+        {
+          "concept_id": 14,
+          "mastery_level": 0.4639930625278097,
+          "gap_severity": 0.036006937472190303,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            8,
+            9,
+            13,
+            15,
+            16
+          ],
+          "intervention_priority": 0.16344026352838756
+        },
+        {
+          "concept_id": 4,
+          "mastery_level": 0.4560297346855673,
+          "gap_severity": 0.04397026531443271,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            15,
+            17
+          ],
+          "intervention_priority": 0.15782359136939694
+        },
+        {
+          "concept_id": 0,
+          "mastery_level": 0.45085644260982016,
+          "gap_severity": 0.04914355739017984,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            5,
+            6,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.12640819778576606
+        },
+        {
+          "concept_id": 15,
+          "mastery_level": 0.46327449115227937,
+          "gap_severity": 0.036725508847720634,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "intervention_priority": 0.12392603679265014
+        },
+        {
+          "concept_id": 9,
+          "mastery_level": 0.46191299084303905,
+          "gap_severity": 0.03808700915696095,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.12015948212009832
+        },
+        {
+          "concept_id": 2,
+          "mastery_level": 0.4624143785829268,
+          "gap_severity": 0.03758562141707322,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.1110848285740325
+        },
+        {
+          "concept_id": 16,
+          "mastery_level": 0.46702317168085583,
+          "gap_severity": 0.03297682831914417,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "intervention_priority": 0.10608996353497382
+        },
+        {
+          "concept_id": 7,
+          "mastery_level": 0.4675398506503532,
+          "gap_severity": 0.032460149349646805,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.10396065106358471
+        },
+        {
+          "concept_id": 3,
+          "mastery_level": 0.4640115456463432,
+          "gap_severity": 0.035988454353656774,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            0,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "intervention_priority": 0.09682353938838555
+        },
+        {
+          "concept_id": 8,
+          "mastery_level": 0.46291013395311575,
+          "gap_severity": 0.037089866046884246,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            4,
+            5,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.09617051846068633
+        },
+        {
+          "concept_id": 13,
+          "mastery_level": 0.4660795479120254,
+          "gap_severity": 0.03392045208797462,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            3,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            16
+          ],
+          "intervention_priority": 0.09039379814217537
+        },
+        {
+          "concept_id": 11,
+          "mastery_level": 0.46235475150452054,
+          "gap_severity": 0.037645248495479455,
+          "related_mastered_concepts": [
+            1
+          ],
+          "related_gap_concepts": [
+            4,
+            5,
+            10,
+            17
+          ],
+          "intervention_priority": 0.08649671289019245
+        },
+        {
+          "concept_id": 6,
+          "mastery_level": 0.4619041317262921,
+          "gap_severity": 0.03809586827370792,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            2,
+            3,
+            12
+          ],
+          "intervention_priority": 0.08471419277752486
+        },
+        {
+          "concept_id": 12,
+          "mastery_level": 0.4634786294364641,
+          "gap_severity": 0.03652137056353588,
+          "related_mastered_concepts": [],
+          "related_gap_concepts": [
+            0,
+            2,
+            3,
+            6,
+            8,
+            13
+          ],
+          "intervention_priority": 0.06983102214031127
+        }
+      ],
+      "learning_recommendations": [
+        {
+          "concept": "mass- acceleration equation",
+          "current_mastery": 0.46855913691195933,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "understanding of projectile motion",
+          "current_mastery": 0.4348811816062048,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "basic kinematics concept",
+            "force analysis",
+            "force calculation"
+          ]
+        },
+        {
+          "concept": "force calculation",
+          "current_mastery": 0.45916090566510254,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "basic kinematics concept",
+            "calculus derivatives"
+          ]
+        },
+        {
+          "concept": "simple arithmetic",
+          "current_mastery": 0.4639930625278097,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "algebraic manipulation",
+            "linear coefficient",
+            "linear equations"
+          ]
+        },
+        {
+          "concept": "force analysis",
+          "current_mastery": 0.4560297346855673,
+          "target_mastery": 0.7,
+          "recommendation_type": "Reinforcement",
+          "suggested_activities": [
+            "Review key concepts",
+            "Complete practice problems",
+            "Prepare for advanced topics"
+          ],
+          "prerequisite_concepts": [
+            "basic kinematics concept"
+          ],
+          "follow_up_concepts": [
+            "basic kinematics concept",
+            "calculus derivatives",
+            "derivative"
+          ]
+        }
+      ],
+      "intervention_priorities": [
+        {
+          "concept": "mass- acceleration equation",
+          "priority_score": 0.26498993495511924,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "understanding of projectile motion",
+          "priority_score": 0.19599517573877023,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        },
+        {
+          "concept": "force calculation",
+          "priority_score": 0.16462035014461077,
+          "urgency_level": "Low",
+          "expected_impact": "High - Will improve multiple related concepts",
+          "time_estimate": "1-2 weeks"
+        }
+      ]
+    }
+  }
+}

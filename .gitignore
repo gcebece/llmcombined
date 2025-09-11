@@ -50,12 +50,13 @@ Thumbs.db
 logs/
 pipeline.log
 
-# Data (keep structure but ignore large files)
-data/raw/*.csv
-data/processed/*.json
-data/processed/*.csv
-reports/*.json
-reports/*.csv
+# Data (keep sample files for demo)
+# Uncomment below lines to ignore large data files in production
+# data/raw/*.csv
+# data/processed/*.json
+# data/processed/*.csv
+# reports/*.json
+# reports/*.csv
 
 # Model files
 *.pkl
